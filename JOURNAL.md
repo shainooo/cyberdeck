@@ -6,7 +6,7 @@
   ==================================================================
 -->
 
-## 11/3/2025 - researched abt the project  
+## 11/3/2025 12:44 AM - researched abt the project  
 
 did some research on r/writerDeck to check out different designs, how people use them, and what kind of software they run. one design really caught my eye and made me want to make something foldable and compact so it’s easy to carry around.
 
@@ -16,4 +16,20 @@ did some research on r/writerDeck to check out different designs, how people use
 not sure how realistic it is to build a foldable keyboard like that though. scissor switches might work, but they don’t seem very diy-friendly. maybe a membrane keyboard, but that doesn’t sound too practical either. i really like the pomera dm30 design too.
 
 both designs i’m drawn to are from pomera, so i might try using low-profile keyswitches and see if i can make a case that folds. it’ll probably end up a bit thicker, but i still think it could be pretty cool.  
+
+## 11/3/2025 12:47 AM - prototyped it in paper  
+
+i also want to add a small slide-out screen at the bottom that works as a dice roller. one of the keys will activate it, and you’ll be able to choose how many sides the dice has before rolling it. i’m planning to run everything on a raspberry pi zero 2 w (or maybe a zero w), with the custom keyboard connected to an adafruit kb2040 through its usb breakout.
+
+i made a quick sketch of the overall design with these features in mind:
+
+![68747470733a2f2f68632d63646e2e68656c312e796f75722d6f626a65637473746f726167652e636f6d2f732f76332f316534386162376237333163336131343761306235373861343339613865613435366637373036335f696d675f313532392e706e67](https://blueprint.hackclub.com/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6Nzg1MSwicHVyIjoiYmxvYl9pZCJ9fQ==--50a391289dae05787f49624e7d386430a6e7d4df/68747470733a2f2f68632d63646e2e68656c312e796f75722d6f626a65637473746f726167652e636f6d2f732f76332f316534386162376237333163336131343761306235373861343339613865613435366637373036335f696d675f313532392e706e67.png)
+
+
+i also drew out how the folding mechanism might work for a keyboard that’s about mechanical thickness:
+
+![68747470733a2f2f68632d63646e2e68656c312e796f75722d6f626a65637473746f726167652e636f6d2f732f76332f616435353166653032356235663032316631626235663163343939623633396531656262666531395f696d675f313533302e706e67](https://blueprint.hackclub.com/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6Nzg1MiwicHVyIjoiYmxvYl9pZCJ9fQ==--8c96162de1d9e6646e485f461009d138fda42937/68747470733a2f2f68632d63646e2e68656c312e796f75722d6f626a65637473746f726167652e636f6d2f732f76332f616435353166653032356235663032316631626235663163343939623633396531656262666531395f696d675f313533302e706e67.png)
+
+
+i’m thinking of using kailh choc v1 switches along with custom mbk keycaps from fk custom.  
 
